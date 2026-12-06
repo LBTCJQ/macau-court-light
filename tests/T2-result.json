@@ -1,0 +1,12 @@
+{
+  "invocation": "$macau-court-light (explicit file read by Codex)",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/street.png --view street --light dusk --brief examples/input/material.txt --id T2 --style examples/output/T1.png --refine \"Maintain the EXACT sidewalk, trees, street perspective and facade of reference 3. Sparse foreground only, at most one small car and one edge tree, do not block entrances. Pedestrians smaller than ref 3, scale to 1.70 m vs 8 m glass podium at equivalent distance. Three pairs, distinct limbs, contact shadows. Airy pale lavender-blue and peach sky, softly luminous interiors. No heavy colors.\"",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 16:45:25 UTC",
+  "end": "2026-12-06 16:46:08 UTC",
+  "request": "tests/T2-request.json",
+  "returned_file": "exec-07dd133d-df34-47de-85d5-07795d18b691.png",
+  "saved": "examples/output/T2.png",
+  "sha256": "02ccaad9937aac75b8260d1c0853169a49fbd4c5a22cf2ab116af5761b817d4e"
+}

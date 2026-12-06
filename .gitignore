@@ -1,0 +1,4 @@
+.venv/
+.env
+*.3dm
+__pycache__/

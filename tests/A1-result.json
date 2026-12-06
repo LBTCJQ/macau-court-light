@@ -1,0 +1,12 @@
+{
+  "invocation": "$macau-court-light (explicit file read by Codex)",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/axo.png --view axo --light day --brief examples/input/material.txt --id A1 ",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 16:43:33 UTC",
+  "end": "2026-12-06 16:45:01 UTC",
+  "request": "tests/A1-request.json",
+  "returned_file": "exec-103746ee-c4de-48f2-96a0-b05881a63f19.png",
+  "saved": "examples/output/A1.png",
+  "sha256": "f0a5708bed712a840e19754765113fcd7a22e90869ba25ecf2c11374c4dbb78d"
+}

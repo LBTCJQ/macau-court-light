@@ -1,0 +1,41 @@
+{
+  "sha": "aafcdd3fc46fb0248e7ab365cbd600446d488567450e43c33b1abe1165cc8863",
+  "checks": {
+    "full.people": [
+      "PASS",
+      "沿前缘可见三组小人物。"
+    ],
+    "full.context": [
+      "PASS",
+      "斜向道路与裙楼边缘平行。"
+    ],
+    "full.building": [
+      "PASS",
+      "十二处屋顶与前排五座塔楼可辨。"
+    ],
+    "detail.people": [
+      "REVIEW",
+      "脚底有影，远景肢体仅数像素。"
+    ],
+    "detail.context": [
+      "PASS",
+      "转角路缘连贯，树池避开行人。"
+    ],
+    "detail.building": [
+      "PASS",
+      "错列处的机房与塔楼边缘未见明显断裂。"
+    ],
+    "cross.people": [
+      "REVIEW",
+      "比 A1 小，仍不能按比例量身高。"
+    ],
+    "cross.context": [
+      "REVIEW",
+      "植栽、斑马线与平面有差异。"
+    ],
+    "cross.building": [
+      "PASS",
+      "塔楼阵列与平面相符。"
+    ]
+  }
+}

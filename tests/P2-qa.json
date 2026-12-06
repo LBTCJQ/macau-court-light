@@ -1,0 +1,41 @@
+{
+  "sha": "34aa79a0880c06f53b868bfb7632ffef95b89965711bbd7ea46d668df483f281",
+  "checks": {
+    "full.people": [
+      "PASS",
+      "六点分为三对，落在人行道。"
+    ],
+    "full.context": [
+      "PASS",
+      "路缘、树冠均为俯视，无天空。"
+    ],
+    "full.building": [
+      "PASS",
+      "三排共十二处机房，左上退界保留。"
+    ],
+    "detail.people": [
+      "REVIEW",
+      "头肩可见，脚底被身体遮挡。"
+    ],
+    "detail.context": [
+      "PASS",
+      "行人避开树池，铺装与玻璃边界清楚。"
+    ],
+    "detail.building": [
+      "REVIEW",
+      "部分屋顶之间的缝隙比底图窄。"
+    ],
+    "cross.people": [
+      "PASS",
+      "较 P1 更接近底图人物投影。"
+    ],
+    "cross.context": [
+      "REVIEW",
+      "周边街道宽度与轴测有差异。"
+    ],
+    "cross.building": [
+      "PASS",
+      "屋顶排列与 A2 对应。"
+    ]
+  }
+}

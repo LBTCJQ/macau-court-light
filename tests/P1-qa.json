@@ -1,0 +1,41 @@
+{
+  "sha": "0aaeb46ec6293a045a6f91e4c1687281299acda128e3cef72ee0ebd1416826d1",
+  "checks": {
+    "full.people": [
+      "PASS",
+      "三组人物位于图下侧街面。"
+    ],
+    "full.context": [
+      "PASS",
+      "周边路面延续俯视，无地平线。"
+    ],
+    "full.building": [
+      "PASS",
+      "十二处屋顶与裙楼凹角可辨。"
+    ],
+    "detail.people": [
+      "REVIEW",
+      "能看到身体侧面，人物投影不够垂直。"
+    ],
+    "detail.context": [
+      "PASS",
+      "右下转角与路缘连续，树冠未盖住人物。"
+    ],
+    "detail.building": [
+      "REVIEW",
+      "相邻屋顶连接处局部缝隙变窄。"
+    ],
+    "cross.people": [
+      "REVIEW",
+      "人物占地比固定平面更大。"
+    ],
+    "cross.context": [
+      "REVIEW",
+      "庭院植栽与轴测无法逐株对应。"
+    ],
+    "cross.building": [
+      "PASS",
+      "机房排布与轴测相符。"
+    ]
+  }
+}

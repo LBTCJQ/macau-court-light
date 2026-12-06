@@ -1,0 +1,12 @@
+{
+  "invocation": "$macau-court-light (explicit file read by Codex)",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/elevation.png --view elevation --light day --brief examples/input/material.txt --id E2 --refine \"Scale correction. This is a very distant 144 m long elevation. The 6 people must be barely perceptible specks far away against storefronts, height just 14 px in the entire image (half of ONE floor). Absolutely NO people in the foreground. Only two small trees framing the edges and one distant car, no obstruction. Calm light silver glass and thin pearl white panels.\"",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 16:44:23 UTC",
+  "end": "2026-12-06 16:45:01 UTC",
+  "request": "tests/E2-request.json",
+  "returned_file": "exec-40c23ba1-f6ef-42a1-82e9-681333e10282.png",
+  "saved": "examples/output/E2.png",
+  "sha256": "c97704f881c2e9e3843a99ea1a1c820fa9da44526dcf05830973021cc505ff3e"
+}

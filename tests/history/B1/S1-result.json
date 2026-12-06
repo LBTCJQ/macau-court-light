@@ -1,0 +1,12 @@
+{
+  "invocation": "$macau-court-light (explicit file read by Codex)",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/street.png --view street --light dusk --brief examples/input/material.txt --id S1 --refine \"Rain just ended. Wet granite reflections, a warm cafe interior, tactile ceramic tile, two people in the foreground walking with an umbrella, human-scale pools of light. No extra buildings at the right edge.\"",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 16:32:47 UTC",
+  "end": "2026-12-06 16:33:17 UTC",
+  "request": "tests/S1-request.json",
+  "returned_file": "exec-f00c9732-59b1-473b-ac61-e0cf1052a859.png",
+  "saved": "examples/output/S1.png",
+  "sha256": "e64bbbf5b0b887f3d37de344822863ef0f5aa59ec26e1e12b058f5ac6138dff4"
+}

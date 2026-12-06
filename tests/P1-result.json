@@ -1,0 +1,12 @@
+{
+  "invocation": "$macau-court-light (explicit file read by Codex)",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/plan.png --view plan --light day --brief examples/input/material.txt --id P1 --refine \"Strict flat 2D orthographic roof plan. ZERO visible walls, facades or windows. Textured pale roofs. Twelve crosses exactly as drawn. Show tiny top-down people.\"",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 16:42:59 UTC",
+  "end": "2026-12-06 16:44:23 UTC",
+  "request": "tests/P1-request.json",
+  "returned_file": "exec-90c0361c-9a70-496d-94fe-c4fb964ce062.png",
+  "saved": "examples/output/P1.png",
+  "sha256": "0aaeb46ec6293a045a6f91e4c1687281299acda128e3cef72ee0ebd1416826d1"
+}

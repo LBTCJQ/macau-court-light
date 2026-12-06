@@ -1,0 +1,12 @@
+{
+  "invocation": "$macau-court-light (explicit file read by Codex)",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/street.png --view street --light day --brief examples/input/material.txt --id T1 ",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 16:42:28 UTC",
+  "end": "2026-12-06 16:43:33 UTC",
+  "request": "tests/T1-request.json",
+  "returned_file": "exec-37812400-ce70-4347-98c9-4860c2830af4.png",
+  "saved": "examples/output/T1.png",
+  "sha256": "e3ab042bdb80717979aa0a767313a49d253d66c0f7e11bb1817bcce330dbcd69"
+}

@@ -1,0 +1,12 @@
+{
+  "invocation": "$macau-court-light (explicit file read by Codex)",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/plan.png --view plan --light day --brief examples/input/material.txt --id P2 --style examples/output/P1.png --refine \"Preserve the twelve exact roof shapes and the straight-down plan. Correct the pedestrians: in plan each is ONE TINY DOT with two shoulders, just 4 pixels across. Six tiny head dots seen from directly above on the lower sidewalk. No visible bodies, legs or long shadows. Minimal street trees, no cars in foreground. Strict 2D architectural plan.\"",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 16:47:08 UTC",
+  "end": "2026-12-06 16:48:52 UTC",
+  "request": "tests/P2-request.json",
+  "returned_file": "exec-b0b975dc-fbb9-4801-8f39-980a5aa927b3.png",
+  "saved": "examples/output/P2.png",
+  "sha256": "34aa79a0880c06f53b868bfb7632ffef95b89965711bbd7ea46d668df483f281"
+}

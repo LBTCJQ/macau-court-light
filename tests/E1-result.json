@@ -1,0 +1,12 @@
+{
+  "invocation": "$macau-court-light (explicit file read by Codex)",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/elevation.png --view elevation --light day --brief examples/input/material.txt --id E1 --refine \"People tiny, just 1.18% of building width or one fifth of podium height. Feet at storefront baseline. Perfectly frontal.\"",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 16:41:07 UTC",
+  "end": "2026-12-06 16:42:28 UTC",
+  "request": "tests/E1-request.json",
+  "returned_file": "exec-02643397-7213-4e0f-b415-d043e8573f04.png",
+  "saved": "examples/output/E1.png",
+  "sha256": "7f940464d3717f1681f45fc03a878d4e3dd7d5aa0bc3ad12cf1b0de49f3ff615"
+}

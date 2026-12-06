@@ -1,0 +1,41 @@
+<meta charset=utf-8><meta name=viewport content="width=device-width"><style>*{box-sizing:border-box}body{background:#112326;color:#f6f1e4;font:18px/1.55 "Microsoft YaHei";margin:3vw 4vw}h1{font-size:2.5vw;margin:.6em 0}b,a,label{color:#f1b574}nav{display:flex;flex-wrap:wrap;gap:15px}button{font:inherit;background:transparent;border:1px solid #72918e;padding:8px 18px;color:white;cursor:pointer}button:focus,button:hover{background:#38615c}main{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:20px 0}img{width:100%;height:53vh;object-fit:contain;background:#1a3033}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:17px/1.65 Consolas,Microsoft YaHei;background:#1c3538;padding:22px}summary{cursor:pointer;color:#8ad9c7}small{color:#a3c2be}</style><b>陈佳谦　 /　 T1　 /　 实际记录回放</b>　<small>由请求和结果日志整理，非调用现场录屏</small><section><h1>01　显式读取 Skill</h1><pre>---
+name: macau-court-light
+description: 从澳门国际中心固定视图生成含街区环境的建筑效果图，按投影补天空，逐轮检查人物、背景、建筑。用于光照和材质方案比较。
+---
+
+# 澳门国际中心 · B3.0
+
+1. 先预检。显式报告本技能路径。按示例指定底图、图种、光照、材料和新编号。prepare.py 检查人物安全圈与低层建筑包围盒。缺项、碰撞、重名或无图像工具就停止。
+2. 锁定主楼。采用浅白、细框、通透店面和低反差天光。第一参考控制相机、裙楼转角和塔楼排布。第二参考 context.png 控制周边方位。可用 --style 加第三参考继承材料。临街与立面补天空、邻楼和街道，俯视图补街区但不加地平线。
+3. 实际出图。将预检 JSON 存至 tests/编号-request.json，按 refs 顺序与 prompt 原文调用 image_gen.imagegen。原样另存至 out，记录工具、时间、路径和 SHA-256。未返回文件不得报成功。
+4. 逐图检查。先对照底图看全景，再按原像素逐组放大人物、街道接缝和塔楼边缘，最后跨图复核。每轮分别记录人物、背景、建筑。检查脚底、肢体与墙树车交叠、地平线与消失点、遮挡、塔楼数量、轮廓及表皮轻重。不可见或无法判断必须记 REVIEW。
+5. 执行 scripts/gate.py。按其模板保存九项判断和理由，绑定输出哈希。缺项不放行。出现 FAIL，保留旧图，用 --refine 针对偏差另存并重查，最多两次。仍失败则撤出推荐图。REVIEW 只作候选。全 PASS 也仅表示二维可见范围通过，不能保证三维无穿模。
+
+```sh
+python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/street.png --view street --light dusk --brief examples/input/material.txt --id own01
+python .agents/skills/macau-court-light/scripts/gate.py own01 --template
+python .agents/skills/macau-court-light/scripts/gate.py own01
+```
+</pre></section><section><h1>02　预检与图像工具请求</h1><pre>python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/street.png --view street --light day --brief examples/input/material.txt --id T1 
+exit = 0
+2026-12-06T16:41:09.067347+00:00
+Skill SHA-256　f439954247c65dc90636f364c690ef660ae2641d295cfb02abb3ef9f474a54dd
+Input SHA-256　bd67613d9aa62751ff06a0546af5b981c8784be8398544b15e9aed1cfae3349a</pre><b>image_gen.imagegen　/　examples/input/street.png</b><pre>Edit reference 1 into a premium photoreal architectural visualization. Match its geometry, framing and camera. Architectural street photograph, exact perspective, crop and vanishing point. Prioritize the intimate scale of the two-level shopfront, quiet interior light and pedestrians. No signage or text. Contemporary architectural photography, high-key, exceptionally clean, airy, light and restrained. Match the subtle material language of a white concrete seaside chapel, fine silver framing and pale timber soffits of a glazed waterside pavilion, distant atmospheric layers of a city park at pastel sunset, and slender silver vertical fins of a contemporary glass tower. Borrow only the visual qualities, never their building shapes. REPLACE ALL placeholder colors, including teal. Towers clad in luminous pearl-white fine panels, pale blue-grey lightly reflective transparent glass, hairline silver mullions, delicate slender vertical fins. Two-floor base is almost entirely transparent clear glass, thin white slab edges, soft birch soffits, fine slender columns. No heavy piers, no brown or gold stone, no dark grids, no dark green facade, no orange cast, no HDR. Muted sage trees, light grey pavement, quiet contemporary streets, pale background buildings in atmospheric haze. Six small natural pedestrians in three distinct pairs at the marks, in casual light clothing. No graphic overlays, text or watermark. Realistic soft directional shadows, fine detail, no harsh contrast. Preserve all original masses and openings between towers. Airy luminous morning, soft pale blue sky and white clouds where visible, soft diffuse natural light.  Reference 2 is a site location diagram ONLY, teal is subject, grey neighbors. Never reproduce diagram style. Surround subject with a plausible lived-in Macau district: streets, stone curbs, crosswalk, restrained trees, nearby apartment blocks with realistic urban depth. Keep main architecture legible. No isolated model, blank void, sea or infinite plaza. Ground all people on clear sidewalk with contact shadows, correct scale and separate limbs. No clipping, floating, distorted windows or mismatched perspective. Fill visible sky with layered atmospheric clouds appropriate to the light, believable distant skyline and adjacent buildings. Preserve silhouette. Street view has an active road and sidewalk receding to the right.</pre></section><section><h1>03　返回、保存与打开</h1><main><img src="../examples/input/street.png"><img src="../examples/output/T1.png"></main><pre>2026-12-06 16:42:28 UTC → 2026-12-06 16:43:33 UTC
+exec-37812400-ce70-4347-98c9-4860c2830af4.png → examples/output/T1.png
+SHA-256　e3ab042bdb80717979aa0a767313a49d253d66c0f7e11bb1817bcce330dbcd69</pre></section><section><h1>04　全景、细部与跨图复核</h1><pre>full.people    PASS    三对主要行人沿人行道递减。
+full.context    PASS    淡蓝天、邻楼和道路向右收束。
+full.building    PASS    前景塔楼裁切和裙楼走向与底图接近。
+detail.people    REVIEW    近处脚底与铺地衔接，远处手脚难辨。
+detail.context    PASS    路缘连续，树干与行人错开。
+detail.building    PASS    玻璃分格连续，未见立柱横穿入口。
+cross.people    REVIEW    最近一对比底图大，不能确认身高。
+cross.context    REVIEW    远处地标与邻楼方位未经实景核实。
+cross.building    PASS    浅白墙面与细框在轴测中也可辨。</pre><pre>T1 REVIEW e3ab042bdb80717979aa0a767313a49d253d66c0f7e11bb1817bcce330dbcd69 exit=3
+T2 REVIEW 02ccaad9937aac75b8260d1c0853169a49fbd4c5a22cf2ab116af5761b817d4e exit=3
+A1 REVIEW f0a5708bed712a840e19754765113fcd7a22e90869ba25ecf2c11374c4dbb78d exit=3
+A2 REVIEW aafcdd3fc46fb0248e7ab365cbd600446d488567450e43c33b1abe1165cc8863 exit=3
+P1 REVIEW 0aaeb46ec6293a045a6f91e4c1687281299acda128e3cef72ee0ebd1416826d1 exit=3
+P2 REVIEW 34aa79a0880c06f53b868bfb7632ffef95b89965711bbd7ea46d668df483f281 exit=3
+E1 FAIL 7f940464d3717f1681f45fc03a878d4e3dd7d5aa0bc3ad12cf1b0de49f3ff615 exit=4
+E2 REVIEW c97704f881c2e9e3843a99ea1a1c820fa9da44526dcf05830973021cc505ff3e exit=3
+E3 REVIEW 78bfde8d38d03b23e11e4230e11e3788eb95e44de246dc487e5621fdee1a59f6 exit=3</pre></section><script>let n=location.search.slice(1);if(n)document.querySelectorAll("section").forEach((s,i)=>s.hidden=i+1!=n)</script>

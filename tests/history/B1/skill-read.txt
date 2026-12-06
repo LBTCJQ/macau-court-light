@@ -1,0 +1,18 @@
+---
+name: macau-court-light
+description: 用澳门国际中心的固定设计底图生成建筑材质与光照候选图。适用于轴测、屋顶平面、正立面及临街透视的方案比较，不用于测绘或修改模型。
+---
+
+# 固定视图的光环境比较 · B1.0
+
+1. 在仓库根目录显式调用本技能。指定底图、图种、day 或 dusk、材料简报和新编号。运行 scripts/prepare.py。缺项、底图不符或编号占用时先停止。不得用旧成图代替底图。
+2. 以原底图为第一参考。保持投影、塔楼排布、裙楼转角和人物尺度。允许更换表皮、光照和少量地面细节。夜景可附同图种日景作第二参考，仅继承材料。
+3. 读取预检返回的 prompt 和 refs。调用 image_gen.imagegen 做带参考图的转换。无权限或工具不可用时停下，注明未出图。不得用文本或底图充当输出。
+4. 原样保存工具 PNG 至 examples/output/编号.png。记录实际调用、时间、参数、输入和输出哈希。打开核查投影、层级、空隙和人物。分开判断文件成功与几何保真。
+5. 主要关系改变则标为待修，不用于几何论证。保留首轮和偏差，针对一个问题加 --refine 复跑新编号。缩图不见人物时查看局部。复测按空间关系判断，不要求逐像素相同。
+
+运行示例，脚本只准备请求，Agent 必须继续执行第 3–5 条。
+
+```sh
+python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/axo.png --view axo --light day --brief examples/input/material.txt --id trial1
+```

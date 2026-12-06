@@ -1,0 +1,41 @@
+{
+  "sha": "7f940464d3717f1681f45fc03a878d4e3dd7d5aa0bc3ad12cf1b0de49f3ff615",
+  "checks": {
+    "full.people": [
+      "FAIL",
+      "人物相对两层裙楼显著偏大。"
+    ],
+    "full.context": [
+      "PASS",
+      "天空与两侧街区填充完整。"
+    ],
+    "full.building": [
+      "PASS",
+      "左低右高和五个前排体量可辨。"
+    ],
+    "detail.people": [
+      "PASS",
+      "左右三组脚底落在铺地上。"
+    ],
+    "detail.context": [
+      "PASS",
+      "树池与路缘相接，行人位于树间。"
+    ],
+    "detail.building": [
+      "PASS",
+      "细框与玻璃店面连续。"
+    ],
+    "cross.people": [
+      "FAIL",
+      "人高与底图目标比例明显不符。"
+    ],
+    "cross.context": [
+      "REVIEW",
+      "两侧邻楼形态与轴测不完全相同。"
+    ],
+    "cross.building": [
+      "PASS",
+      "塔楼与裙楼分层与底图一致。"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "invocation": "$macau-court-light (explicit file read by Codex)",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/elevation.png --view elevation --light day --brief examples/input/material.txt --id E3 --style examples/output/E2.png --refine \"Keep architecture and framing of reference 3 and shrink every pedestrian silhouette to SIXTY PERCENT of its current height. Tiny distant people just 18 pixels tall on a 1767 pixel wide canvas, each shorter than half the height of one shop window. All six remain. Two edge trees, one small distant car only. No other changes.\"",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 16:46:21 UTC",
+  "end": "2026-12-06 16:46:56 UTC",
+  "request": "tests/E3-request.json",
+  "returned_file": "exec-541c41b7-0377-49ab-be1a-c1d9e7462b79.png",
+  "saved": "examples/output/E3.png",
+  "sha256": "78bfde8d38d03b23e11e4230e11e3788eb95e44de246dc487e5621fdee1a59f6"
+}

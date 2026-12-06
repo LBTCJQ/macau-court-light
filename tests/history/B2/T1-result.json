@@ -1,0 +1,12 @@
+{
+  "invocation": "$macau-court-light (explicit file read by Codex)",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/street.png --view street --light dusk --brief examples/input/material.txt --id T1 --refine \"Rain has just ended. Glowing cafe interior, wet granite reflections, spectacular indigo and coral clouds, distant city down the street. Place three pairs on the sidewalk, spaced apart with visible feet and separate silhouettes, no umbrellas.\"",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 16:38:54 UTC",
+  "end": "2026-12-06 16:39:46 UTC",
+  "request": "tests/T1-request.json",
+  "returned_file": "exec-47d9c3ca-e5e1-4ce0-a1f4-df60df086241.png",
+  "saved": "examples/output/T1.png",
+  "sha256": "e5888703edc25f34563179f332c31ad43f91276e058a03d164a73687e2eb449f"
+}

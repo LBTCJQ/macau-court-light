@@ -1,0 +1,41 @@
+{
+  "sha": "c97704f881c2e9e3843a99ea1a1c820fa9da44526dcf05830973021cc505ff3e",
+  "checks": {
+    "full.people": [
+      "PASS",
+      "三对人物位于裙楼前缘。"
+    ],
+    "full.context": [
+      "PASS",
+      "左右边树与一辆车未盖住主体。"
+    ],
+    "full.building": [
+      "PASS",
+      "主体仍为正面，后排略高。"
+    ],
+    "detail.people": [
+      "REVIEW",
+      "脚下有接触影，部分腿部只有数像素。"
+    ],
+    "detail.context": [
+      "PASS",
+      "右侧街道与远景衔接，无明显断层。"
+    ],
+    "detail.building": [
+      "PASS",
+      "底层玻璃结构与上层薄板分开。"
+    ],
+    "cross.people": [
+      "REVIEW",
+      "人高较 E1 减小，仍高于 0.21。"
+    ],
+    "cross.context": [
+      "REVIEW",
+      "背景地标换侧，实际方位无法确认。"
+    ],
+    "cross.building": [
+      "PASS",
+      "五个前排体量与底图对应。"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "sha": "f0a5708bed712a840e19754765113fcd7a22e90869ba25ecf2c11374c4dbb78d",
+  "checks": {
+    "full.people": [
+      "PASS",
+      "三对行人沿裙楼前缘分布。"
+    ],
+    "full.context": [
+      "PASS",
+      "邻楼和交叉口延续斜向俯视。"
+    ],
+    "full.building": [
+      "PASS",
+      "前排五座与后排错列关系可辨。"
+    ],
+    "detail.people": [
+      "REVIEW",
+      "三组均有接地投影，肩臂遮挡难排除。"
+    ],
+    "detail.context": [
+      "PASS",
+      "右下路缘转角与斑马线衔接。"
+    ],
+    "detail.building": [
+      "PASS",
+      "屋顶凹槽清晰，细框压低墙面厚重感。"
+    ],
+    "cross.people": [
+      "REVIEW",
+      "相较底图，人物与裙楼的高度比增大。"
+    ],
+    "cross.context": [
+      "REVIEW",
+      "右侧道路宽度与平面图不完全一致。"
+    ],
+    "cross.building": [
+      "PASS",
+      "十二处机房与平面对应，细部不据此计量。"
+    ]
+  }
+}

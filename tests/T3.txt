@@ -1,0 +1,4 @@
+usage: prepare.py [-h] --input INPUT --view VIEW --light LIGHT --brief BRIEF
+                  --id ID [--style STYLE] [--refine REFINE]
+prepare.py: error: the following arguments are required: --input
+exit=2 file=False UTC=2026-12-06T16:40:53.9994221Z

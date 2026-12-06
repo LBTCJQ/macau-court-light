@@ -1,0 +1,8 @@
+gate.py probe 1  BLOCKED: missing review
+gate.py probe --template 0 Fill each pair with PASS, REVIEW or FAIL and a specific observation. 
+gate.py probe 1  BLOCKED: missing judgment
+gate.py probe 1  BLOCKED: incomplete or stale review
+prepare.py --input examples/input/street.png --view street --light day --brief examples/input/material.txt --id bad 2  usage: prepare.py [-h] --input INPUT --view VIEW --light LIGHT --brief BRIEF
+                  --id ID [--style STYLE] [--refine REFINE]
+prepare.py: error: Figure intersects building clearance envelope
+Four deliberate boundary probes passed in a temporary copy.

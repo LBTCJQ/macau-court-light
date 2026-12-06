@@ -1,0 +1,12 @@
+{
+  "invocation": "$macau-court-light (explicit file read by Codex)",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/axo.png --view axo --light day --brief examples/input/material.txt --id A2 --style examples/output/A1.png --refine \"Keep reference 3's bright architecture and exact twelve towers. Crucial: make all six people very tiny distant scale figures, 9 pixels high, one third of their size in ref 3. The podium is TWO floors tall, people just one fifth that height. A few small street trees, avoid traffic.\"",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 16:49:23 UTC",
+  "end": "2026-12-06 16:50:27 UTC",
+  "request": "tests/A2-request.json",
+  "returned_file": "exec-89e40606-6752-4b83-9ce8-817c375644c8.png",
+  "saved": "examples/output/A2.png",
+  "sha256": "aafcdd3fc46fb0248e7ab365cbd600446d488567450e43c33b1abe1165cc8863"
+}
