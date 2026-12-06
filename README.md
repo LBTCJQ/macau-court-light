@@ -26,3 +26,5 @@ python tests/probe.py
 陈佳谦建模、整理视觉参考、发起本轮调用、确认比例规则并提出树冠修改。Codex 协助编写、执行、记录及量读。使用 skill-creator 与 imagegen。Pillow（HPND 系列许可）校验图像，底图阶段使用 rhino3dm（MIT）、NumPy（BSD-3-Clause）。规则组织参考课程资料和 https://agentskills.io/specification 。
 
 [资料来源与许可、适用范围、使用注意事项](说明与注意事项.md)
+
+[本人规则、原始答复与复核入口](tests/student/证据索引.md)

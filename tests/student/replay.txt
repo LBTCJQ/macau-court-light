@@ -1,0 +1,51 @@
+A1 REVIEW f0a5708bed712a840e19754765113fcd7a22e90869ba25ecf2c11374c4dbb78d
+A2 REVIEW aafcdd3fc46fb0248e7ab365cbd600446d488567450e43c33b1abe1165cc8863
+CJ1 REVIEW 7a6dbf7141699938340fc88ba318fa0b5688b45dd0af16cb52c6704988d3fbda
+CJ2 REVIEW 4af8a1b597bfdf461c44797313fa484b37925eca1f386af7cd1a7fe642a59ada
+CJ4 REVIEW 5074e5dd45f34ba4e74b62cb9101e31e8abb6a2dd09390fa51708fcf70c4cf92
+E1 FAIL 7f940464d3717f1681f45fc03a878d4e3dd7d5aa0bc3ad12cf1b0de49f3ff615
+E2 REVIEW c97704f881c2e9e3843a99ea1a1c820fa9da44526dcf05830973021cc505ff3e
+E3 REVIEW 78bfde8d38d03b23e11e4230e11e3788eb95e44de246dc487e5621fdee1a59f6
+P1 REVIEW 0aaeb46ec6293a045a6f91e4c1687281299acda128e3cef72ee0ebd1416826d1
+P2 REVIEW 34aa79a0880c06f53b868bfb7632ffef95b89965711bbd7ea46d668df483f281
+T1 REVIEW e3ab042bdb80717979aa0a767313a49d253d66c0f7e11bb1817bcce330dbcd69
+T2 REVIEW 02ccaad9937aac75b8260d1c0853169a49fbd4c5a22cf2ab116af5761b817d4e
+A1 PNG (1473, 1068) f0a5708bed712a84
+A2 PNG (1473, 1068) aafcdd3fc46fb024
+CJ1 PNG (1613, 975) 7a6dbf7141699938
+CJ2 PNG (1613, 975) 4af8a1b597bfdf46
+CJ4 PNG (1613, 975) 5074e5dd45f34ba4
+E1 PNG (1767, 890) 7f940464d3717f16
+E2 PNG (1767, 890) c97704f881c2e9e3
+E3 PNG (1767, 890) 78bfde8d38d03b23
+P1 PNG (1419, 1108) 0aaeb46ec6293a04
+P2 PNG (1419, 1108) 34aa79a0880c06f5
+T1 PNG (1613, 975) e3ab042bdb807179
+T2 PNG (1613, 975) 02ccaad9937aac75
+T3: no file. Integrity check only, no AI regeneration.
+CJ1/CJ2: identical input references, material and refinement. Only light and id differ. CJ3: blocked.
+CJ1 REVIEW 7a6dbf7141699938340fc88ba318fa0b5688b45dd0af16cb52c6704988d3fbda
+CJ2 REVIEW 4af8a1b597bfdf461c44797313fa484b37925eca1f386af7cd1a7fe642a59ada
+CJ4 REVIEW 5074e5dd45f34ba4e74b62cb9101e31e8abb6a2dd09390fa51708fcf70c4cf92
+E1 [60, 96] ratio 0.625 FAIL
+E2 [32, 90] ratio 0.356 FAIL
+E3 [33, 89] ratio 0.371 FAIL
+synthetic [170, 1000] exit 0
+synthetic [255, 1000] exit 0
+synthetic [169, 1000] exit 4
+synthetic [256, 1000] exit 4
+synthetic None exit 3
+gate.py probe 1  BLOCKED: missing review
+gate.py probe --template 0 Fill each pair with PASS, REVIEW or FAIL and a specific observation. 
+gate.py probe 1  BLOCKED: missing judgment
+gate.py probe 1  BLOCKED: incomplete or stale review
+prepare.py --input examples/input/street.png --view street --light day --brief examples/input/material.txt --id bad 2  usage: prepare.py [-h] --input INPUT --view VIEW --light LIGHT --brief BRIEF
+                  --id ID [--style STYLE] [--refine REFINE]
+prepare.py: error: Figure intersects building clearance envelope
+Four deliberate boundary probes passed in a temporary copy.
+2026-12-06T18:04:27.389675+00:00 request replay only
+CJ3 omission replay: exit 2, no output
+CJ1 identical prompt, ordered references, preflight, skill and stored output digest 7a6dbf7141699938340fc88ba318fa0b5688b45dd0af16cb52c6704988d3fbda
+CJ2 identical prompt, ordered references, preflight, skill and stored output digest 4af8a1b597bfdf461c44797313fa484b37925eca1f386af7cd1a7fe642a59ada
+CJ4 identical prompt, ordered references, preflight, skill and stored output digest 5074e5dd45f34ba4e74b62cb9101e31e8abb6a2dd09390fa51708fcf70c4cf92
+All archival checks passed. No image generation in this replay.
