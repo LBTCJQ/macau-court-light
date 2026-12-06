@@ -1,0 +1,41 @@
+{
+  "sha": "5074e5dd45f34ba4e74b62cb9101e31e8abb6a2dd09390fa51708fcf70c4cf92",
+  "checks": {
+    "full.people": [
+      "PASS",
+      "三对行人沿街递减。"
+    ],
+    "full.context": [
+      "PASS",
+      "路缘和邻楼向右收束。"
+    ],
+    "full.building": [
+      "PASS",
+      "两层玻璃裙楼与塔楼前缘连续。"
+    ],
+    "detail.people": [
+      "REVIEW",
+      "近处脚底贴地，远处肢体像素不足。"
+    ],
+    "detail.context": [
+      "PASS",
+      "树干底部仍在左侧树池，冠缘未遮住近处行人。"
+    ],
+    "detail.building": [
+      "PASS",
+      "浅白板边和细框连续，店面入口可辨。"
+    ],
+    "cross.people": [
+      "REVIEW",
+      "近处人物高度接近 CJ2，仍比底图大。"
+    ],
+    "cross.context": [
+      "REVIEW",
+      "树高增幅约 28%，冠缘向右伸出更多，左侧超出画框。"
+    ],
+    "cross.building": [
+      "PASS",
+      "跨图主楼轮廓接近，室内陈设有变化。"
+    ]
+  }
+}

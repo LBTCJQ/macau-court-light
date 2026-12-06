@@ -1,3 +1,7 @@
+# B4.0 本人发起复测
+
+[运行与修订](student/run.md) · [本人意见](student/陈佳谦.md)
+
 # B3.0 测试与修订　2026-12-07（UTC+8）
 
 Codex 显式读取 .agents/skills/macau-court-light/SKILL.md 后运行。未验证自动发现、学生本人操作或教师复现。tests/skill-read.txt 为读取副本。

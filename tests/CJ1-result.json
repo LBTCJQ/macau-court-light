@@ -1,0 +1,13 @@
+{
+  "invocation": "陈佳谦发起 $macau-court-light，Codex 按路径读取并调用",
+  "command": "python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/street.png --view street --light day --brief examples/input/material.txt --style examples/output/T1.png --id CJ1 --refine \"Preserve the framing and design of reference 3. Sparse trees, one small car, three pairs walking, visible feet. Keep nearest pedestrians small, 6 percent of the image height. Keep the same buildings and sidewalk. Make the selected lighting clearly legible on the sky and glass without strong saturation.\"",
+  "preflight_exit": 0,
+  "tool": "image_gen.imagegen",
+  "start": "2026-12-06 17:27:59 UTC",
+  "end": "2026-12-06 17:28:38 UTC",
+  "request": "tests/CJ1-request.json",
+  "returned_file": "exec-f7a8e32f-94c2-4e06-bd2a-c25257f3c8e0.png",
+  "saved": "examples/output/CJ1.png",
+  "sha256": "7a6dbf7141699938340fc88ba318fa0b5688b45dd0af16cb52c6704988d3fbda",
+  "gate4_sha": "4e1c0a1d6c081108e386570731706b6d9cfaeea6ad05c9c58fc3422e99ec231a"
+}

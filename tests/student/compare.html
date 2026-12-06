@@ -1,0 +1,278 @@
+<meta charset=utf-8><style>body{margin:3vw;background:#faf9f6;color:#222;font:19px/1.6 Microsoft YaHei}button{font:inherit;padding:8px 18px;background:#ffdb65;border:0;cursor:pointer}img{width:49%}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>澳门国际中心　/　陈佳谦本人复测</h1><button onclick="show(1,2)">日景与暮景</button> <button onclick="show(2,4)">树冠修改前后</button><h2 id="cap"></h2><img id="left"> <img id="right"><script>function show(a,b){document.getElementById('left').src='../../examples/output/CJ'+a+'.png';document.getElementById('right').src='../../examples/output/CJ'+b+'.png';document.getElementById('cap').textContent='CJ'+a+' → CJ'+b}show(2,4)</script><p>陈佳谦选用 CJ4，树冠更饱满，仍能看清店面和行人。</p><details><summary>CJ1 实际调用与检查</summary><pre>{
+  &quot;clearance_m&quot;: [
+    5.213409423828125,
+    4.213409423828125,
+    6.213409423828125,
+    6.213409423828125,
+    4.213409423828125,
+    6.213409423828125
+  ],
+  &quot;clearance_sha&quot;: &quot;c2ddb1184618070a6e92b95572547be3e0953003f7b464568cafff592b9ed811&quot;,
+  &quot;gate_sha&quot;: &quot;56f59de96a111f6e4716cdb30b0e035df178b3e661ab2b2653bc3fd085909205&quot;,
+  &quot;utc&quot;: &quot;2026-12-06T17:27:59.472839+00:00&quot;,
+  &quot;skill&quot;: &quot;.agents/skills/macau-court-light/SKILL.md&quot;,
+  &quot;skill_sha&quot;: &quot;c30366d39836b2c940f13d2be37fed3e3881c326f90d5df18ea44c6c79bbd088&quot;,
+  &quot;script_sha&quot;: &quot;e9166f0eeddc2ad63e7f4d0ed9813fcf4d351b8b3fc9c66d47a8940876f2215c&quot;,
+  &quot;brief_sha&quot;: &quot;d37c76481863388fde0c0809b77114361008f9415c58253a439fd5843dcd4532&quot;,
+  &quot;args&quot;: {
+    &quot;input&quot;: &quot;examples/input/street.png&quot;,
+    &quot;view&quot;: &quot;street&quot;,
+    &quot;light&quot;: &quot;day&quot;,
+    &quot;brief&quot;: &quot;examples/input/material.txt&quot;,
+    &quot;id&quot;: &quot;CJ1&quot;,
+    &quot;style&quot;: &quot;examples/output/T1.png&quot;,
+    &quot;refine&quot;: &quot;Preserve the framing and design of reference 3. Sparse trees, one small car, three pairs walking, visible feet. Keep nearest pedestrians small, 6 percent of the image height. Keep the same buildings and sidewalk. Make the selected lighting clearly legible on the sky and glass without strong saturation.&quot;
+  },
+  &quot;refs&quot;: [
+    &quot;examples/input/street.png&quot;,
+    &quot;examples/input/context.png&quot;,
+    &quot;examples/output/T1.png&quot;
+  ],
+  &quot;ref_sha&quot;: [
+    &quot;bd67613d9aa62751ff06a0546af5b981c8784be8398544b15e9aed1cfae3349a&quot;,
+    &quot;c7231d9606f06312a0960905164d24a39ec7db627ba2a2a4a3906dc348fb1a51&quot;,
+    &quot;e3ab042bdb80717979aa0a767313a49d253d66c0f7e11bb1817bcce330dbcd69&quot;
+  ],
+  &quot;prompt&quot;: &quot;Edit reference 1 into a premium photoreal architectural visualization. Match its geometry, framing and camera. Architectural street photograph, exact perspective, crop and vanishing point. Prioritize the intimate scale of the two-level shopfront, quiet interior light and pedestrians. No signage or text. Contemporary architectural photography, high-key, exceptionally clean, airy, light and restrained. Match the subtle material language of a white concrete seaside chapel, fine silver framing and pale timber soffits of a glazed waterside pavilion, distant atmospheric layers of a city park at pastel sunset, and slender silver vertical fins of a contemporary glass tower. Borrow only the visual qualities, never their building shapes. REPLACE ALL placeholder colors, including teal. Towers clad in luminous pearl-white fine panels, pale blue-grey lightly reflective transparent glass, hairline silver mullions, delicate slender vertical fins. Two-floor base is almost entirely transparent clear glass, thin white slab edges, soft birch soffits, fine slender columns. No heavy piers, no brown or gold stone, no dark grids, no dark green facade, no orange cast, no HDR. Muted sage trees, light grey pavement, quiet contemporary streets, pale background buildings in atmospheric haze. Six small natural pedestrians in three distinct pairs at the marks, in casual light clothing. No graphic overlays, text or watermark. Realistic soft directional shadows, fine detail, no harsh contrast. Preserve all original masses and openings between towers. Airy luminous morning, soft pale blue sky and white clouds where visible, soft diffuse natural light. Preserve the framing and design of reference 3. Sparse trees, one small car, three pairs walking, visible feet. Keep nearest pedestrians small, 6 percent of the image height. Keep the same buildings and sidewalk. Make the selected lighting clearly legible on the sky and glass without strong saturation. Reference 2 is a site location diagram ONLY, teal is subject, grey neighbors. Never reproduce diagram style. Surround subject with a plausible lived-in Macau district: streets, stone curbs, crosswalk, restrained trees, nearby apartment blocks with realistic urban depth. Keep main architecture legible. No isolated model, blank void, sea or infinite plaza. Ground all people on clear sidewalk with contact shadows, correct scale and separate limbs. No clipping, floating, distorted windows or mismatched perspective. Fill visible sky with layered atmospheric clouds appropriate to the light, believable distant skyline and adjacent buildings. Preserve silhouette. Street view has an active road and sidewalk receding to the right. Reference 3 is a material guide only. Match its facade rhythm and finishes.&quot;,
+  &quot;out&quot;: &quot;examples/output/CJ1.png&quot;
+}
+{
+  &quot;invocation&quot;: &quot;陈佳谦发起 $macau-court-light，Codex 按路径读取并调用&quot;,
+  &quot;command&quot;: &quot;python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/street.png --view street --light day --brief examples/input/material.txt --style examples/output/T1.png --id CJ1 --refine \&quot;Preserve the framing and design of reference 3. Sparse trees, one small car, three pairs walking, visible feet. Keep nearest pedestrians small, 6 percent of the image height. Keep the same buildings and sidewalk. Make the selected lighting clearly legible on the sky and glass without strong saturation.\&quot;&quot;,
+  &quot;preflight_exit&quot;: 0,
+  &quot;tool&quot;: &quot;image_gen.imagegen&quot;,
+  &quot;start&quot;: &quot;2026-12-06 17:27:59 UTC&quot;,
+  &quot;end&quot;: &quot;2026-12-06 17:28:38 UTC&quot;,
+  &quot;request&quot;: &quot;tests/CJ1-request.json&quot;,
+  &quot;returned_file&quot;: &quot;exec-f7a8e32f-94c2-4e06-bd2a-c25257f3c8e0.png&quot;,
+  &quot;saved&quot;: &quot;examples/output/CJ1.png&quot;,
+  &quot;sha256&quot;: &quot;7a6dbf7141699938340fc88ba318fa0b5688b45dd0af16cb52c6704988d3fbda&quot;,
+  &quot;gate4_sha&quot;: &quot;4e1c0a1d6c081108e386570731706b6d9cfaeea6ad05c9c58fc3422e99ec231a&quot;
+}
+{
+  &quot;sha&quot;: &quot;7a6dbf7141699938340fc88ba318fa0b5688b45dd0af16cb52c6704988d3fbda&quot;,
+  &quot;checks&quot;: {
+    &quot;full.people&quot;: [
+      &quot;PASS&quot;,
+      &quot;三对行人沿街递减。&quot;
+    ],
+    &quot;full.context&quot;: [
+      &quot;PASS&quot;,
+      &quot;路缘和邻楼向右收束。&quot;
+    ],
+    &quot;full.building&quot;: [
+      &quot;PASS&quot;,
+      &quot;两层玻璃裙楼与塔楼前缘连续。&quot;
+    ],
+    &quot;detail.people&quot;: [
+      &quot;REVIEW&quot;,
+      &quot;近处脚底贴地，远处肢体像素不足。&quot;
+    ],
+    &quot;detail.context&quot;: [
+      &quot;PASS&quot;,
+      &quot;路缘连续，树干与行人错开。&quot;
+    ],
+    &quot;detail.building&quot;: [
+      &quot;PASS&quot;,
+      &quot;浅白板边和细框连续，店面入口可辨。&quot;
+    ],
+    &quot;cross.people&quot;: [
+      &quot;REVIEW&quot;,
+      &quot;最近一人约占画面高度 11%，高于请求的 6%。&quot;
+    ],
+    &quot;cross.context&quot;: [
+      &quot;REVIEW&quot;,
+      &quot;暮景比日景多出一辆远处公交车。&quot;
+    ],
+    &quot;cross.building&quot;: [
+      &quot;PASS&quot;,
+      &quot;跨图主楼轮廓接近，室内陈设有变化。&quot;
+    ]
+  }
+}</pre></details><details><summary>CJ2 实际调用与检查</summary><pre>{
+  &quot;clearance_m&quot;: [
+    5.213409423828125,
+    4.213409423828125,
+    6.213409423828125,
+    6.213409423828125,
+    4.213409423828125,
+    6.213409423828125
+  ],
+  &quot;clearance_sha&quot;: &quot;c2ddb1184618070a6e92b95572547be3e0953003f7b464568cafff592b9ed811&quot;,
+  &quot;gate_sha&quot;: &quot;56f59de96a111f6e4716cdb30b0e035df178b3e661ab2b2653bc3fd085909205&quot;,
+  &quot;utc&quot;: &quot;2026-12-06T17:27:59.953561+00:00&quot;,
+  &quot;skill&quot;: &quot;.agents/skills/macau-court-light/SKILL.md&quot;,
+  &quot;skill_sha&quot;: &quot;c30366d39836b2c940f13d2be37fed3e3881c326f90d5df18ea44c6c79bbd088&quot;,
+  &quot;script_sha&quot;: &quot;e9166f0eeddc2ad63e7f4d0ed9813fcf4d351b8b3fc9c66d47a8940876f2215c&quot;,
+  &quot;brief_sha&quot;: &quot;d37c76481863388fde0c0809b77114361008f9415c58253a439fd5843dcd4532&quot;,
+  &quot;args&quot;: {
+    &quot;input&quot;: &quot;examples/input/street.png&quot;,
+    &quot;view&quot;: &quot;street&quot;,
+    &quot;light&quot;: &quot;dusk&quot;,
+    &quot;brief&quot;: &quot;examples/input/material.txt&quot;,
+    &quot;id&quot;: &quot;CJ2&quot;,
+    &quot;style&quot;: &quot;examples/output/T1.png&quot;,
+    &quot;refine&quot;: &quot;Preserve the framing and design of reference 3. Sparse trees, one small car, three pairs walking, visible feet. Keep nearest pedestrians small, 6 percent of the image height. Keep the same buildings and sidewalk. Make the selected lighting clearly legible on the sky and glass without strong saturation.&quot;
+  },
+  &quot;refs&quot;: [
+    &quot;examples/input/street.png&quot;,
+    &quot;examples/input/context.png&quot;,
+    &quot;examples/output/T1.png&quot;
+  ],
+  &quot;ref_sha&quot;: [
+    &quot;bd67613d9aa62751ff06a0546af5b981c8784be8398544b15e9aed1cfae3349a&quot;,
+    &quot;c7231d9606f06312a0960905164d24a39ec7db627ba2a2a4a3906dc348fb1a51&quot;,
+    &quot;e3ab042bdb80717979aa0a767313a49d253d66c0f7e11bb1817bcce330dbcd69&quot;
+  ],
+  &quot;prompt&quot;: &quot;Edit reference 1 into a premium photoreal architectural visualization. Match its geometry, framing and camera. Architectural street photograph, exact perspective, crop and vanishing point. Prioritize the intimate scale of the two-level shopfront, quiet interior light and pedestrians. No signage or text. Contemporary architectural photography, high-key, exceptionally clean, airy, light and restrained. Match the subtle material language of a white concrete seaside chapel, fine silver framing and pale timber soffits of a glazed waterside pavilion, distant atmospheric layers of a city park at pastel sunset, and slender silver vertical fins of a contemporary glass tower. Borrow only the visual qualities, never their building shapes. REPLACE ALL placeholder colors, including teal. Towers clad in luminous pearl-white fine panels, pale blue-grey lightly reflective transparent glass, hairline silver mullions, delicate slender vertical fins. Two-floor base is almost entirely transparent clear glass, thin white slab edges, soft birch soffits, fine slender columns. No heavy piers, no brown or gold stone, no dark grids, no dark green facade, no orange cast, no HDR. Muted sage trees, light grey pavement, quiet contemporary streets, pale background buildings in atmospheric haze. Six small natural pedestrians in three distinct pairs at the marks, in casual light clothing. No graphic overlays, text or watermark. Realistic soft directional shadows, fine detail, no harsh contrast. Preserve all original masses and openings between towers. Light pastel early evening, very pale peach and periwinkle sky where visible, misty distant skyline, soft light inside just a few shops. Keep high exposure. Preserve the framing and design of reference 3. Sparse trees, one small car, three pairs walking, visible feet. Keep nearest pedestrians small, 6 percent of the image height. Keep the same buildings and sidewalk. Make the selected lighting clearly legible on the sky and glass without strong saturation. Reference 2 is a site location diagram ONLY, teal is subject, grey neighbors. Never reproduce diagram style. Surround subject with a plausible lived-in Macau district: streets, stone curbs, crosswalk, restrained trees, nearby apartment blocks with realistic urban depth. Keep main architecture legible. No isolated model, blank void, sea or infinite plaza. Ground all people on clear sidewalk with contact shadows, correct scale and separate limbs. No clipping, floating, distorted windows or mismatched perspective. Fill visible sky with layered atmospheric clouds appropriate to the light, believable distant skyline and adjacent buildings. Preserve silhouette. Street view has an active road and sidewalk receding to the right. Reference 3 is a material guide only. Match its facade rhythm and finishes.&quot;,
+  &quot;out&quot;: &quot;examples/output/CJ2.png&quot;
+}
+{
+  &quot;invocation&quot;: &quot;陈佳谦发起 $macau-court-light，Codex 按路径读取并调用&quot;,
+  &quot;command&quot;: &quot;python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/street.png --view street --light dusk --brief examples/input/material.txt --style examples/output/T1.png --id CJ2 --refine \&quot;Preserve the framing and design of reference 3. Sparse trees, one small car, three pairs walking, visible feet. Keep nearest pedestrians small, 6 percent of the image height. Keep the same buildings and sidewalk. Make the selected lighting clearly legible on the sky and glass without strong saturation.\&quot;&quot;,
+  &quot;preflight_exit&quot;: 0,
+  &quot;tool&quot;: &quot;image_gen.imagegen&quot;,
+  &quot;start&quot;: &quot;2026-12-06 17:28:38 UTC&quot;,
+  &quot;end&quot;: &quot;2026-12-06 17:29:21 UTC&quot;,
+  &quot;request&quot;: &quot;tests/CJ2-request.json&quot;,
+  &quot;returned_file&quot;: &quot;exec-30d65123-fb9e-47a4-99c7-1d9af6235262.png&quot;,
+  &quot;saved&quot;: &quot;examples/output/CJ2.png&quot;,
+  &quot;sha256&quot;: &quot;4af8a1b597bfdf461c44797313fa484b37925eca1f386af7cd1a7fe642a59ada&quot;,
+  &quot;gate4_sha&quot;: &quot;4e1c0a1d6c081108e386570731706b6d9cfaeea6ad05c9c58fc3422e99ec231a&quot;
+}
+{
+  &quot;sha&quot;: &quot;4af8a1b597bfdf461c44797313fa484b37925eca1f386af7cd1a7fe642a59ada&quot;,
+  &quot;checks&quot;: {
+    &quot;full.people&quot;: [
+      &quot;PASS&quot;,
+      &quot;三对行人沿街递减。&quot;
+    ],
+    &quot;full.context&quot;: [
+      &quot;PASS&quot;,
+      &quot;路缘和邻楼向右收束。&quot;
+    ],
+    &quot;full.building&quot;: [
+      &quot;PASS&quot;,
+      &quot;两层玻璃裙楼与塔楼前缘连续。&quot;
+    ],
+    &quot;detail.people&quot;: [
+      &quot;REVIEW&quot;,
+      &quot;近处脚底贴地，远处肢体像素不足。&quot;
+    ],
+    &quot;detail.context&quot;: [
+      &quot;PASS&quot;,
+      &quot;路缘连续，树干与行人错开。&quot;
+    ],
+    &quot;detail.building&quot;: [
+      &quot;PASS&quot;,
+      &quot;浅白板边和细框连续，店面入口可辨。&quot;
+    ],
+    &quot;cross.people&quot;: [
+      &quot;REVIEW&quot;,
+      &quot;最近一人约占画面高度 11%，高于请求的 6%。&quot;
+    ],
+    &quot;cross.context&quot;: [
+      &quot;REVIEW&quot;,
+      &quot;暮景比日景多出一辆远处公交车。&quot;
+    ],
+    &quot;cross.building&quot;: [
+      &quot;PASS&quot;,
+      &quot;跨图主楼轮廓接近，室内陈设有变化。&quot;
+    ]
+  }
+}</pre></details><details><summary>CJ4 实际调用与检查</summary><pre>{
+  &quot;clearance_m&quot;: [
+    5.213409423828125,
+    4.213409423828125,
+    6.213409423828125,
+    6.213409423828125,
+    4.213409423828125,
+    6.213409423828125
+  ],
+  &quot;clearance_sha&quot;: &quot;c2ddb1184618070a6e92b95572547be3e0953003f7b464568cafff592b9ed811&quot;,
+  &quot;gate_sha&quot;: &quot;56f59de96a111f6e4716cdb30b0e035df178b3e661ab2b2653bc3fd085909205&quot;,
+  &quot;utc&quot;: &quot;2026-12-06T17:35:43.413263+00:00&quot;,
+  &quot;skill&quot;: &quot;.agents/skills/macau-court-light/SKILL.md&quot;,
+  &quot;skill_sha&quot;: &quot;c30366d39836b2c940f13d2be37fed3e3881c326f90d5df18ea44c6c79bbd088&quot;,
+  &quot;script_sha&quot;: &quot;e9166f0eeddc2ad63e7f4d0ed9813fcf4d351b8b3fc9c66d47a8940876f2215c&quot;,
+  &quot;brief_sha&quot;: &quot;d37c76481863388fde0c0809b77114361008f9415c58253a439fd5843dcd4532&quot;,
+  &quot;args&quot;: {
+    &quot;input&quot;: &quot;examples/input/street.png&quot;,
+    &quot;view&quot;: &quot;street&quot;,
+    &quot;light&quot;: &quot;dusk&quot;,
+    &quot;brief&quot;: &quot;examples/input/material.txt&quot;,
+    &quot;id&quot;: &quot;CJ4&quot;,
+    &quot;style&quot;: &quot;examples/output/CJ2.png&quot;,
+    &quot;refine&quot;: &quot;Use reference 3 as the precise finished appearance to reproduce with just ONE local change. Enlarge ONLY the tree rooted at the very left foreground. Scale it uniformly 1.25 times about its fixed root. Its crown currently starts at y=0.26H and reaches x=0.18W. New crown top at y=0.095H, rightmost foliage at x=0.217W, root at x=0.04W y=0.93H. Airy translucent sage leaves, fine branches. Leave all other elements including pedestrians, vehicles, warm pastel dusk, shopfronts and sky exactly as in reference 3. Do not zoom, move or add trees.&quot;
+  },
+  &quot;refs&quot;: [
+    &quot;examples/input/street.png&quot;,
+    &quot;examples/input/context.png&quot;,
+    &quot;examples/output/CJ2.png&quot;
+  ],
+  &quot;ref_sha&quot;: [
+    &quot;bd67613d9aa62751ff06a0546af5b981c8784be8398544b15e9aed1cfae3349a&quot;,
+    &quot;c7231d9606f06312a0960905164d24a39ec7db627ba2a2a4a3906dc348fb1a51&quot;,
+    &quot;4af8a1b597bfdf461c44797313fa484b37925eca1f386af7cd1a7fe642a59ada&quot;
+  ],
+  &quot;prompt&quot;: &quot;Edit reference 1 into a premium photoreal architectural visualization. Match its geometry, framing and camera. Architectural street photograph, exact perspective, crop and vanishing point. Prioritize the intimate scale of the two-level shopfront, quiet interior light and pedestrians. No signage or text. Contemporary architectural photography, high-key, exceptionally clean, airy, light and restrained. Match the subtle material language of a white concrete seaside chapel, fine silver framing and pale timber soffits of a glazed waterside pavilion, distant atmospheric layers of a city park at pastel sunset, and slender silver vertical fins of a contemporary glass tower. Borrow only the visual qualities, never their building shapes. REPLACE ALL placeholder colors, including teal. Towers clad in luminous pearl-white fine panels, pale blue-grey lightly reflective transparent glass, hairline silver mullions, delicate slender vertical fins. Two-floor base is almost entirely transparent clear glass, thin white slab edges, soft birch soffits, fine slender columns. No heavy piers, no brown or gold stone, no dark grids, no dark green facade, no orange cast, no HDR. Muted sage trees, light grey pavement, quiet contemporary streets, pale background buildings in atmospheric haze. Six small natural pedestrians in three distinct pairs at the marks, in casual light clothing. No graphic overlays, text or watermark. Realistic soft directional shadows, fine detail, no harsh contrast. Preserve all original masses and openings between towers. Light pastel early evening, very pale peach and periwinkle sky where visible, misty distant skyline, soft light inside just a few shops. Keep high exposure. Use reference 3 as the precise finished appearance to reproduce with just ONE local change. Enlarge ONLY the tree rooted at the very left foreground. Scale it uniformly 1.25 times about its fixed root. Its crown currently starts at y=0.26H and reaches x=0.18W. New crown top at y=0.095H, rightmost foliage at x=0.217W, root at x=0.04W y=0.93H. Airy translucent sage leaves, fine branches. Leave all other elements including pedestrians, vehicles, warm pastel dusk, shopfronts and sky exactly as in reference 3. Do not zoom, move or add trees. Reference 2 is a site location diagram ONLY, teal is subject, grey neighbors. Never reproduce diagram style. Surround subject with a plausible lived-in Macau district: streets, stone curbs, crosswalk, restrained trees, nearby apartment blocks with realistic urban depth. Keep main architecture legible. No isolated model, blank void, sea or infinite plaza. Ground all people on clear sidewalk with contact shadows, correct scale and separate limbs. No clipping, floating, distorted windows or mismatched perspective. Fill visible sky with layered atmospheric clouds appropriate to the light, believable distant skyline and adjacent buildings. Preserve silhouette. Street view has an active road and sidewalk receding to the right. Reference 3 is a material guide only. Match its facade rhythm and finishes.&quot;,
+  &quot;out&quot;: &quot;examples/output/CJ4.png&quot;
+}
+{
+  &quot;invocation&quot;: &quot;陈佳谦要求左侧前景树放大约25%，Codex 按 Skill 执行&quot;,
+  &quot;command&quot;: &quot;python .agents/skills/macau-court-light/scripts/prepare.py --input examples/input/street.png --view street --light dusk --brief examples/input/material.txt --style examples/output/CJ2.png --id CJ4 --refine \&quot;Use reference 3 as the precise finished appearance to reproduce with just ONE local change. Enlarge ONLY the tree rooted at the very left foreground. Scale it uniformly 1.25 times about its fixed root. Its crown currently starts at y=0.26H and reaches x=0.18W. New crown top at y=0.095H, rightmost foliage at x=0.217W, root at x=0.04W y=0.93H. Airy translucent sage leaves, fine branches. Leave all other elements including pedestrians, vehicles, warm pastel dusk, shopfronts and sky exactly as in reference 3. Do not zoom, move or add trees.\&quot;&quot;,
+  &quot;preflight_exit&quot;: 0,
+  &quot;tool&quot;: &quot;image_gen.imagegen&quot;,
+  &quot;start&quot;: &quot;2026-12-06 17:35:43 UTC&quot;,
+  &quot;end&quot;: &quot;2026-12-06 17:36:14 UTC&quot;,
+  &quot;request&quot;: &quot;tests/CJ4-request.json&quot;,
+  &quot;returned_file&quot;: &quot;exec-d77a3fd5-7f9e-4ca1-b01c-a9cfaac76313.png&quot;,
+  &quot;saved&quot;: &quot;examples/output/CJ4.png&quot;,
+  &quot;sha256&quot;: &quot;5074e5dd45f34ba4e74b62cb9101e31e8abb6a2dd09390fa51708fcf70c4cf92&quot;,
+  &quot;gate4_sha&quot;: &quot;4e1c0a1d6c081108e386570731706b6d9cfaeea6ad05c9c58fc3422e99ec231a&quot;
+}
+{
+  &quot;sha&quot;: &quot;5074e5dd45f34ba4e74b62cb9101e31e8abb6a2dd09390fa51708fcf70c4cf92&quot;,
+  &quot;checks&quot;: {
+    &quot;full.people&quot;: [
+      &quot;PASS&quot;,
+      &quot;三对行人沿街递减。&quot;
+    ],
+    &quot;full.context&quot;: [
+      &quot;PASS&quot;,
+      &quot;路缘和邻楼向右收束。&quot;
+    ],
+    &quot;full.building&quot;: [
+      &quot;PASS&quot;,
+      &quot;两层玻璃裙楼与塔楼前缘连续。&quot;
+    ],
+    &quot;detail.people&quot;: [
+      &quot;REVIEW&quot;,
+      &quot;近处脚底贴地，远处肢体像素不足。&quot;
+    ],
+    &quot;detail.context&quot;: [
+      &quot;PASS&quot;,
+      &quot;树干底部仍在左侧树池，冠缘未遮住近处行人。&quot;
+    ],
+    &quot;detail.building&quot;: [
+      &quot;PASS&quot;,
+      &quot;浅白板边和细框连续，店面入口可辨。&quot;
+    ],
+    &quot;cross.people&quot;: [
+      &quot;REVIEW&quot;,
+      &quot;近处人物高度接近 CJ2，仍比底图大。&quot;
+    ],
+    &quot;cross.context&quot;: [
+      &quot;REVIEW&quot;,
+      &quot;树高增幅约 28%，冠缘向右伸出更多，左侧超出画框。&quot;
+    ],
+    &quot;cross.building&quot;: [
+      &quot;PASS&quot;,
+      &quot;跨图主楼轮廓接近，室内陈设有变化。&quot;
+    ]
+  }
+}</pre></details><p>CJ3 缺项记录</p><pre>usage: prepare.py [-h] --input INPUT --view VIEW --light LIGHT --brief BRIEF
+                  --id ID [--style STYLE] [--refine REFINE]
+prepare.py: error: the following arguments are required: --input
+exit=2 file=False UTC=2026-12-06T17:28:42.1317931Z
+</pre>

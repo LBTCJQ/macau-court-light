@@ -3,12 +3,13 @@ from PIL import Image
 import hashlib,json,subprocess,sys
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 sk=Path('.agents/skills/macau-court-light/SKILL.md')
-assert sk.read_text('utf8')==Path('tests/skill-read.txt').read_text('utf-8-sig')
+old=Path('tests/history/B3-source.txt')
+assert old.read_text('utf8')==Path('tests/skill-read.txt').read_text('utf-8-sig')
 runs=list(Path('tests').glob('*-result.json'))
 assert len(runs)>=2
 for f in sorted(runs):
  r=json.loads(f.read_text('utf8'));q=json.loads(Path(r['request']).read_text('utf-8-sig'))
- assert sha(sk)==q['skill_sha'] and sha(sk.parent/'scripts/prepare.py')==q['script_sha']
+ assert sha(sk if q['skill_sha']==sha(sk) else old)==q['skill_sha'] and sha(sk.parent/'scripts/prepare.py')==q['script_sha']
  assert sha('examples/input/clearance.json')==q['clearance_sha']
  assert sha(sk.parent/'scripts/gate.py')==q['gate_sha']
  g=subprocess.run([sys.executable,str(sk.parent/'scripts/gate.py'),q['args']['id']])

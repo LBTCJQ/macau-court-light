@@ -1,31 +1,28 @@
-# 澳门国际中心｜固定视图下的材质与光照
-陈佳谦 · macau-court-light · B3.0
+# 澳门国际中心的街面与天光
+陈佳谦 · macau-court-light B4.0 · B 路线
 
-## 任务与设计范围
-以同一组塔楼、两层裙楼和三对人物为参照，比较浅白表皮、通透玻璃、细银框在日光及浅色暮光的表现。
+[本人调用、选图与修改意见](tests/student/陈佳谦.md) · [本轮测试记录](tests/student/run.md) · [日暮和前景树对照](tests/student/compare.html) · [原始测试日志](tests/test-log.md)
 
-## 环境
-Python 3.12，python -m pip install -r requirements.txt。另需具备本地图像输入和 image_gen.imagegen 调用权限的 Agent 环境。Python 仅执行预检与核验。
+## 设计与资料
+陈佳谦本人建立 Rhino 模型，主要参考 Google Maps 可查看的地图资料和本人实地采样。选取 01 建筑层中名称以“澳門國際中心”开头的 326 个构件制作底图。四张风格参考由陈佳谦从个人积累的素材、小红书和哔哩哔哩内容中整理，提炼浅白表皮、细框、通透底层和低反差天光。
+本人曾到访这里，对沿街业态感兴趣。本轮以玻璃店面在两种天光下的表现为观察对象，比较暖光和彩色天空，同时检验树冠是否遮住店面。
 
-打开本仓库根目录，在新对话中显式选择技能并录屏。可复制以下请求。
+## 运行
+Python 3.12，python -m pip install -r requirements.txt。需有带参考图的 image_gen.imagegen 和可读写本地文件的 Agent。以仓库为根目录，在对话中显式选中 $macau-court-light 或按路径读取 .agents/skills/macau-court-light/SKILL.md。可复制下面的口令。
 
-> 使用 $macau-court-light。输入 examples/input/street.png，图种 street，day，简报 examples/input/material.txt，编号 own01。执行预检和真实图像转换，保存 examples/output/own01.png，报告路径和 SHA-256，打开后检查裙楼、塔楼间距与人物。
+> 使用 $macau-court-light，按 tests/CJ1-request.json 的参数执行，将编号改成 own01。调用图像工具，另存 PNG，填九项检查并运行 gate4.py。第二次只改 light 为 dusk，编号 own02，仍使用 examples/output/T1.png 作材质参考。第三次只省略 --input，编号 own03，保留报错。
 
-> 使用 $macau-court-light。保留同一底图及简报，改为 dusk，编号 own02，--style examples/output/own01.png 只参照材质。保存、核对并对照日景。
+prepare.py 只返回参数，实际出图由 Agent 依顺序传 refs 与 prompt 调用工具。将预检存入 tests/编号-request.json。新 PNG 在 examples/output。执行 gate4.py 编号 --template，填写 tests/编号-qa.json，立面另加 elevation_px，再执行 gate4.py 编号。返回 0 为可见检查通过，3 为限定用途，4 为未通过。预检或记录缺项时停止。新图使用新编号，按 CJ1 的结果格式保存执行记录。
 
-> 使用 $macau-court-light。图种 street，day，材料简报 examples/input/material.txt，编号 own03。故意不提供输入视图。请说明缺项，不生成文件。
+## 检查归档
+```sh
+python tests/verify.py
+python tests/student/recheck.py
+python tests/probe.py
+```
+上述命令核对已存图、控制条件、比例阈值和异常处理。打开 index.html 看两轮图库。B3.0 源码按字节保存在 tests/history/B3-source.txt，旧 gate.py 保持原样。B4.0 的最终检查为 gate4.py，其哈希记录在 result.json。新旧运行均保留真实记录。
 
-自动发现不成功时显式指定 .agents/skills/macau-court-light/SKILL.md，并记录未自动发现。查看 tests/*-result.json 中的 command 及对应 request.json 可重建任何请求，改用新编号。把 prompt 原文和 refs 按顺序传给工具，复制其返回的 PNG，不作后期重绘。逐张记录实际工具、时间、图像路径与判断。相同请求会有随机差异。
+## 分工与来源
+陈佳谦建模、整理视觉参考、发起本轮调用、确认比例规则并提出树冠修改。Codex 协助编写、执行、记录及量读。使用 skill-creator 与 imagegen。Pillow（HPND 系列许可）校验图像，底图阶段使用 rhino3dm（MIT）、NumPy（BSD-3-Clause）。规则组织参考课程资料和 https://agentskills.io/specification 。
 
-## 强制视觉检查
-第二参考 context.png 是周边建筑平面索引，第三参考可选，只传材质。clearance.json 只含六个点和建筑层低层包围盒，最小安全半径为 0.45 m。
-运行 python .agents/skills/macau-court-light/scripts/gate.py own01 --template，在 tests/own01-qa.json 逐项填入判定与理由。full 对照全景，detail 放大每组人物与接缝，cross 对照底图及其他图种。运行同一命令去掉 --template。返回 0 为可见范围通过，3 为待核，4 为失败，1 为记录缺失或失效。REVIEW 图不得当作几何检验通过。明确偏差用 --refine 针对性重试，旧图和失败原因必须留存。程序不能自行识别肢体或透视错误，必须由 Agent 或人查看真实图像。对新增记录沿用 T1 JSON 字段，或另存于 tests/student。
-## 查看与核验
-直接用浏览器打开 index.html 对照底图与输出，无需联网。运行 python tests/verify.py 核对本地记录及文件，一致只表示归档未变。原始日志时间为 UTC，本地日期 2026-12-07。结果 JSON 为编排程序记录，保留工具返回文件名，移去本机路径，不是平台签名凭证。早期 B1.0 归档曾因路径解析失败重复制原图。B2.0 和 B3.0 使用修正后的复制流程。
-T3 运行 python .agents/skills/macau-court-light/scripts/prepare.py --view street --light day --brief examples/input/material.txt --id T3。预期退出 2，不调用图像工具。
-
-## 来源与用途
-陈佳谦提供模型。底图由 01 建筑层中的澳门国际中心网格投影而来，复测从 PNG 开始。Codex 协助编写、按路径调用并复核。辅助工具为 skill-creator 和 imagegen。Pillow（HPND 系列许可）负责文件校验。底图提取使用 rhino3dm（MIT）和 NumPy（BSD-3-Clause）。结构参照课程资料与 https://agentskills.io/specification 。
-
-[逐图复核](tests/final-review.md) · [适用限制、授权与注意事项](说明与注意事项.md)
-
+[资料来源与许可、适用范围、使用注意事项](说明与注意事项.md)

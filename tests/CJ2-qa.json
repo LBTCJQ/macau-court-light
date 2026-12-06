@@ -1,0 +1,41 @@
+{
+  "sha": "4af8a1b597bfdf461c44797313fa484b37925eca1f386af7cd1a7fe642a59ada",
+  "checks": {
+    "full.people": [
+      "PASS",
+      "三对行人沿街递减。"
+    ],
+    "full.context": [
+      "PASS",
+      "路缘和邻楼向右收束。"
+    ],
+    "full.building": [
+      "PASS",
+      "两层玻璃裙楼与塔楼前缘连续。"
+    ],
+    "detail.people": [
+      "REVIEW",
+      "近处脚底贴地，远处肢体像素不足。"
+    ],
+    "detail.context": [
+      "PASS",
+      "路缘连续，树干与行人错开。"
+    ],
+    "detail.building": [
+      "PASS",
+      "浅白板边和细框连续，店面入口可辨。"
+    ],
+    "cross.people": [
+      "REVIEW",
+      "最近一人约占画面高度 11%，高于请求的 6%。"
+    ],
+    "cross.context": [
+      "REVIEW",
+      "暮景比日景多出一辆远处公交车。"
+    ],
+    "cross.building": [
+      "PASS",
+      "跨图主楼轮廓接近，室内陈设有变化。"
+    ]
+  }
+}

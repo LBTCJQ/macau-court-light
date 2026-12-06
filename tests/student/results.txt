@@ -1,0 +1,12 @@
+CJ1/CJ2: identical input references, material and refinement. Only light and id differ. CJ3: blocked.
+CJ1 REVIEW 7a6dbf7141699938340fc88ba318fa0b5688b45dd0af16cb52c6704988d3fbda
+CJ2 REVIEW 4af8a1b597bfdf461c44797313fa484b37925eca1f386af7cd1a7fe642a59ada
+CJ4 REVIEW 5074e5dd45f34ba4e74b62cb9101e31e8abb6a2dd09390fa51708fcf70c4cf92
+E1 [60, 96] ratio 0.625 FAIL
+E2 [32, 90] ratio 0.356 FAIL
+E3 [33, 89] ratio 0.371 FAIL
+synthetic [170, 1000] exit 0
+synthetic [255, 1000] exit 0
+synthetic [169, 1000] exit 4
+synthetic [256, 1000] exit 4
+synthetic None exit 3
